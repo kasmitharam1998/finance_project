@@ -1,0 +1,18 @@
+ailure_reasons = {
+        # Securities side (the seller)
+        "INSUFFICIENT_SECURITIES": "the seller doesn't hold enough shares on the day. This is the classic and most common cause.",
+        "PENDING_RECEIPT": "the seller is waiting on shares from another trade that also failed, so one fail causes another (a 'daisy chain').",
+        "SECURITIES_ON_LOAN": "the shares were lent out and weren't recalled in time.",
+        "CORPORATE_ACTION": "a split, dividend or merger changed the shares, so the trade details no longer match.",
+
+        # Cash side (the buyer)
+        "INSUFFICIENT_CASH": "not enough money in the account.",
+        "FX_NOT_SETTLED": "the buyer needed to convert currency (for example USD to SGD) and the conversion hadn't arrived yet.",
+        "CREDIT_LIMIT_EXCEEDED": "the custodian won't fund the payment because the client is over its credit line.",
+
+        # Instructions and matching
+        "WRONG_SSI": "wrong or outdated settlement instructions (custodian or account).",
+        "UNMATCHED_TRADE": "the two sides' details disagree, such as a different price, quantity or settlement date, so the depository can't match them.",
+        "LATE_CONFIRMATION": "the trade wasn't confirmed or affirmed in time. This got more common after the US moved to T+1, since there's less time.",
+        "MISSING_INSTRUCTION": "one side never sent its instruction at all."
+    }
