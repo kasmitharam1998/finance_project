@@ -1,0 +1,101 @@
+trade_id,break_type,original_value,broken_value
+T000522,Price typo,239.3,239.32
+T000738,Price typo,610.51,610.49
+T000741,Price typo,408.97,408.92
+T000661,Price typo,3.97,3.88
+T000412,Price typo,16.99,17.04
+T000679,Price typo,552.51,552.15
+T000627,Price typo,172.75,172.57
+T000514,Price typo,523.01,523.1
+T000860,Price typo,851.21,851.26
+T000137,Price typo,34.67,34.65
+T000812,Price typo,616.27,616.72
+T000077,Price typo,2.71,2.17
+T000637,Price typo,133.45,133.5
+T000974,Price typo,598.35,598.53
+T000939,Price typo,25.94,25.89
+T000900,Price typo,23.46,23.48
+T000281,Price typo,3.22,3.13
+T000884,Price typo,133.16,133.25
+T000762,Price typo,301.91,301.96
+T000320,Price typo,45.53,45.35
+T000550,Quantity error,1500,15000
+T000175,Quantity error,4700,4800
+T000372,Quantity error,1400,14000
+T000528,Quantity error,400,500
+T000211,Quantity error,100,1000
+T000236,Quantity error,900,800
+T000102,Quantity error,27600,27500
+T000987,Quantity error,1500,1400
+T000903,Quantity error,6400,6300
+T000948,Quantity error,2200,2300
+T000347,Quantity error,1800,1700
+T000140,Quantity error,3900,4000
+T000622,Quantity error,200,2000
+T000500,Quantity error,100,1
+T000371,Quantity error,17000,17100
+T000199,Quantity error,1500,15000
+T000688,Quantity error,700,800
+T000585,Quantity error,600,500
+T000902,Quantity error,400,4000
+T000060,Quantity error,2800,2900
+T000329,Date error,2026-06-22,2026-06-23
+T000097,Date error,2026-09-28,2026-09-29
+T000313,Date error,2026-02-13,2026-02-16
+T000975,Date error,2026-06-08,2026-06-09
+T000300,Date error,2026-12-10,2026-12-11
+T000278,Date error,2026-07-22,2026-07-23
+T000925,Date error,2026-06-11,2026-06-12
+T000602,Date error,2026-03-30,2026-03-31
+T000440,Date error,2026-01-21,2026-01-22
+T000838,Date error,2026-10-13,2026-10-14
+T000571,Date error,2026-03-25,2026-03-26
+T000880,Date error,2026-10-30,2026-11-02
+T000262,Date error,2026-06-22,2026-06-23
+T000579,Date error,2026-10-15,2026-10-16
+T000024,Date error,2026-04-29,2026-04-30
+T000031,Date error,2026-08-06,2026-08-07
+T000618,Date error,2026-01-13,2026-01-14
+T000011,Date error,2026-06-12,2026-06-15
+T000222,Date error,2026-11-11,2026-11-12
+T000821,Date error,2026-11-30,2026-12-01
+T000297,Missing on their side,Present,Dropped
+T000055,Missing on their side,Present,Dropped
+T000543,Missing on their side,Present,Dropped
+T000210,Missing on their side,Present,Dropped
+T000605,Missing on their side,Present,Dropped
+T000693,Missing on their side,Present,Dropped
+T000663,Missing on their side,Present,Dropped
+T000867,Missing on their side,Present,Dropped
+T000071,Missing on their side,Present,Dropped
+T000544,Missing on their side,Present,Dropped
+T000108,Missing on their side,Present,Dropped
+T000494,Missing on their side,Present,Dropped
+T000591,Missing on their side,Present,Dropped
+T000742,Missing on their side,Present,Dropped
+T000293,Missing on their side,Present,Dropped
+T000290,Missing on their side,Present,Dropped
+T000653,Missing on their side,Present,Dropped
+T000040,Missing on their side,Present,Dropped
+T000590,Missing on their side,Present,Dropped
+T000308,Missing on their side,Present,Dropped
+TRD_EXTRA_0001,Extra on their side,Not in your file,Added
+TRD_EXTRA_0002,Extra on their side,Not in your file,Added
+TRD_EXTRA_0003,Extra on their side,Not in your file,Added
+TRD_EXTRA_0004,Extra on their side,Not in your file,Added
+TRD_EXTRA_0005,Extra on their side,Not in your file,Added
+TRD_EXTRA_0006,Extra on their side,Not in your file,Added
+TRD_EXTRA_0007,Extra on their side,Not in your file,Added
+TRD_EXTRA_0008,Extra on their side,Not in your file,Added
+TRD_EXTRA_0009,Extra on their side,Not in your file,Added
+TRD_EXTRA_0010,Extra on their side,Not in your file,Added
+TRD_EXTRA_0011,Extra on their side,Not in your file,Added
+TRD_EXTRA_0012,Extra on their side,Not in your file,Added
+TRD_EXTRA_0013,Extra on their side,Not in your file,Added
+TRD_EXTRA_0014,Extra on their side,Not in your file,Added
+TRD_EXTRA_0015,Extra on their side,Not in your file,Added
+TRD_EXTRA_0016,Extra on their side,Not in your file,Added
+TRD_EXTRA_0017,Extra on their side,Not in your file,Added
+TRD_EXTRA_0018,Extra on their side,Not in your file,Added
+TRD_EXTRA_0019,Extra on their side,Not in your file,Added
+TRD_EXTRA_0020,Extra on their side,Not in your file,Added
